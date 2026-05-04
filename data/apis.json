@@ -1,0 +1,302 @@
+[
+  {
+    "id": "openweathermap",
+    "name": "OpenWeatherMap",
+    "description": "Current weather data, forecasts, and historical data for any location worldwide. Supports 200,000+ cities with minute-level precision.",
+    "category": "Weather",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://openweathermap.org/api",
+    "cors": true
+  },
+  {
+    "id": "weatherapi",
+    "name": "WeatherAPI",
+    "description": "Real-time weather, 14-day forecasts, history, marine data, and astronomy info. Simple REST API with a generous free tier.",
+    "category": "Weather",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://www.weatherapi.com/docs/",
+    "cors": true
+  },
+  {
+    "id": "alphavantage",
+    "name": "Alpha Vantage",
+    "description": "Realtime and historical financial data — stock prices, technical indicators, forex, and cryptocurrency. Free tier includes 25 requests/day.",
+    "category": "Finance",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://www.alphavantage.co/documentation/",
+    "cors": true
+  },
+  {
+    "id": "coingecko",
+    "name": "CoinGecko",
+    "description": "Comprehensive cryptocurrency data — prices, market cap, trading volume, exchange data, and historical charts for 10,000+ coins. No auth on public endpoints.",
+    "category": "Finance",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://www.coingecko.com/en/api/documentation",
+    "cors": true
+  },
+  {
+    "id": "exchangerate-api",
+    "name": "ExchangeRate-API",
+    "description": "Simple and reliable currency exchange rate API. Supports 160+ currencies with real-time and historical rates. Free plan available.",
+    "category": "Finance",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://www.exchangerate-api.com/docs/",
+    "cors": true
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI API",
+    "description": "Access GPT-4o, DALL·E 3, Whisper, and embeddings. Build intelligent applications with state-of-the-art language, image, and audio AI models.",
+    "category": "AI/ML",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://platform.openai.com/docs",
+    "cors": false
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face Inference",
+    "description": "Run thousands of open-source AI models — text generation, image classification, translation, and more — via a single unified API.",
+    "category": "AI/ML",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://huggingface.co/docs/api-inference/",
+    "cors": true
+  },
+  {
+    "id": "thesportsdb",
+    "name": "TheSportsDB",
+    "description": "Open sports database covering teams, players, events, and scores across football, basketball, baseball, and 20+ other sports.",
+    "category": "Sports",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://www.thesportsdb.com/api.php",
+    "cors": true
+  },
+  {
+    "id": "api-football",
+    "name": "API-Football",
+    "description": "Comprehensive football (soccer) data — live scores, fixtures, standings, player statistics, and odds across 900+ leagues worldwide.",
+    "category": "Sports",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://www.api-football.com/documentation-v3",
+    "cors": false
+  },
+  {
+    "id": "nominatim",
+    "name": "Nominatim",
+    "description": "OpenStreetMap's geocoding and reverse geocoding API. Convert addresses to coordinates and look up any location worldwide — completely free, no key needed.",
+    "category": "Maps",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://nominatim.org/release-docs/develop/api/Overview/",
+    "cors": true
+  },
+  {
+    "id": "tmdb",
+    "name": "The Movie Database",
+    "description": "The go-to API for movie and TV data — cast, crew, trailers, ratings, recommendations, trending content, and images for millions of titles.",
+    "category": "Entertainment",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://developer.themoviedb.org/docs",
+    "cors": true
+  },
+  {
+    "id": "pokeapi",
+    "name": "PokéAPI",
+    "description": "A comprehensive RESTful API for all Pokémon data — species, moves, abilities, items, evolutions, and game mechanics. No auth required.",
+    "category": "Entertainment",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://pokeapi.co/docs/v2",
+    "cors": true
+  },
+  {
+    "id": "newsapi",
+    "name": "NewsAPI",
+    "description": "Search and retrieve live news articles from 80,000+ sources worldwide. Filter by source, keyword, category, language, and date range.",
+    "category": "News",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://newsapi.org/docs",
+    "cors": false
+  },
+  {
+    "id": "gnews",
+    "name": "GNews",
+    "description": "Access global news articles in real time. Search by keyword, topic, country, or language with structured JSON responses.",
+    "category": "News",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://gnews.io/docs/v4",
+    "cors": true
+  },
+  {
+    "id": "nasa",
+    "name": "NASA APIs",
+    "description": "Astronomy Picture of the Day, Mars Rover photos, asteroid tracking, Earth satellite imagery, and more from NASA's open data platform.",
+    "category": "Science",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://api.nasa.gov/",
+    "cors": true
+  },
+  {
+    "id": "openlibrary",
+    "name": "Open Library",
+    "description": "Access metadata for millions of books — covers, author bios, ISBNs, subject classifications, and reading lists from the Internet Archive.",
+    "category": "Science",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://openlibrary.org/developers/api",
+    "cors": true
+  },
+  {
+    "id": "github",
+    "name": "GitHub REST API",
+    "description": "Interact with GitHub's entire platform — repos, commits, issues, pull requests, users, and Actions. 60 unauthenticated requests/hour.",
+    "category": "Developer Tools",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://docs.github.com/en/rest",
+    "cors": true
+  },
+  {
+    "id": "jsonplaceholder",
+    "name": "JSONPlaceholder",
+    "description": "Free fake REST API for testing and prototyping. Provides posts, comments, todos, albums, photos, and users — no setup, no auth needed.",
+    "category": "Developer Tools",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://jsonplaceholder.typicode.com/",
+    "cors": true
+  },
+  {
+    "id": "randomuser",
+    "name": "Random User Generator",
+    "description": "Generate random user data — names, emails, photos, addresses, and demographics — for UI mockups, testing datasets, and prototyping.",
+    "category": "Developer Tools",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://randomuser.me/documentation",
+    "cors": true
+  },
+  {
+    "id": "devto",
+    "name": "DEV Community API",
+    "description": "Browse and publish articles on DEV.to. Access posts by tag, user, or organization. Perfect for developer content aggregation and display.",
+    "category": "Developer Tools",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://developers.forem.com/api",
+    "cors": true
+  },
+  {
+    "id": "themealdb",
+    "name": "TheMealDB",
+    "description": "Open meal and recipe database with categories, ingredients, cooking instructions, and meal images from cuisines around the world.",
+    "category": "Food",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://www.themealdb.com/api.php",
+    "cors": true
+  },
+  {
+    "id": "openfoodfacts",
+    "name": "Open Food Facts",
+    "description": "Open database of food products with ingredients, nutritional facts, allergens, and additives for 3M+ products. Community-driven and always free.",
+    "category": "Food",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://world.openfoodfacts.org/data",
+    "cors": true
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit API",
+    "description": "Access posts, comments, subreddits, awards, and user data from Reddit. Read operations are freely available; write ops require OAuth.",
+    "category": "Social",
+    "auth": "OAuth",
+    "hasFreeTier": true,
+    "url": "https://www.reddit.com/dev/api/",
+    "cors": false
+  },
+  {
+    "id": "restcountries",
+    "name": "REST Countries",
+    "description": "Get detailed information about any country — capital, population, languages, currencies, timezones, flags, and geographic data.",
+    "category": "Government",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://restcountries.com/",
+    "cors": true
+  },
+  {
+    "id": "usda-fooddata",
+    "name": "USDA FoodData Central",
+    "description": "Access nutritional data for 600,000+ foods from the USDA. Detailed nutrient profiles, branded food items, and research datasets.",
+    "category": "Health",
+    "auth": "API Key",
+    "hasFreeTier": true,
+    "url": "https://fdc.nal.usda.gov/api-guide.html",
+    "cors": true
+  },
+  {
+    "id": "pokeapi-graphql",
+    "name": "Open Trivia Database",
+    "description": "A free, user-contributed trivia question database. Get random questions by category, difficulty, and type — no authentication required.",
+    "category": "Entertainment",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://opentdb.com/api_config.php",
+    "cors": true
+  },
+  {
+    "id": "dogapi",
+    "name": "Dog CEO API",
+    "description": "Random dog photos sorted by breed from a curated dataset of 20,000+ images. Dead simple, always free, no authentication needed.",
+    "category": "Entertainment",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://dog.ceo/dog-api/documentation/",
+    "cors": true
+  },
+  {
+    "id": "chucknorris",
+    "name": "Chuck Norris API",
+    "description": "A free JSON API for hand-curated Chuck Norris facts and jokes. Filter by category or get a random entry — great for testing and demos.",
+    "category": "Entertainment",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://api.chucknorris.io/",
+    "cors": true
+  },
+  {
+    "id": "ipify",
+    "name": "ipify",
+    "description": "A simple public IP address API. Returns your IP in JSON, JSONP, or plain text. Handles 30 billion+ requests per month. No auth needed.",
+    "category": "Developer Tools",
+    "auth": "None",
+    "hasFreeTier": true,
+    "url": "https://www.ipify.org/",
+    "cors": true
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "description": "Access 3M+ free high-resolution photos contributed by professional photographers. Search by keyword, fetch random photos, or curate collections.",
+    "category": "Entertainment",
+    "auth": "OAuth",
+    "hasFreeTier": true,
+    "url": "https://unsplash.com/developers",
+    "cors": true
+  }
+]
